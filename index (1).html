@@ -1,0 +1,134 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gestor Inteligente de Anúncios</title><style>
+*{box-sizing:border-box} :root{--navy:#103560;--blue:#1765d9;--ink:#16233b;--muted:#52657a;--line:#d7e0ea;--bg:#f4f7fa} body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif} header{display:flex;align-items:center;gap:18px;background:var(--navy);color:white;padding:20px 30px;min-height:100px} header h1{margin:0;font-size:clamp(21px,2.35vw,34px);line-height:1.15}header p{margin:6px 0 0;color:#e0ebfa;font-size:16px}.brand-icon{width:60px;height:60px;flex:none}.platform{margin-left:auto;background:#ffdf50;color:#123560;border-radius:30px;padding:9px 17px;font-weight:750;white-space:nowrap}.shell{display:grid;grid-template-columns:225px minmax(0,1fr);min-height:calc(100vh - 100px)} aside{display:flex;flex-direction:column;padding:18px 13px;border-right:1px solid var(--line);background:#f9fbfd} nav{display:grid;gap:7px}nav a{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:650;padding:12px;border-radius:8px}nav a:hover,nav a:focus-visible{background:#e0edff}nav a.active{background:var(--blue);color:white}nav svg{width:21px;height:21px;flex:none}.status{margin-top:30px;background:#e3f5e8;color:#14642d;padding:14px;border-radius:9px;font-weight:700}.status small{display:block;color:#346548;font-weight:500} main{padding:18px;min-width:0}.notice{margin:0 0 15px;color:#4a6079;font-size:13px}.dashboard{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:14px;align-items:start}.stack{display:grid;gap:14px;min-width:0}.panel{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden;min-width:0}.panel h2{margin:0;background:#f0f6fd;padding:13px 16px;font-size:20px;letter-spacing:-.4px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:9px}.panel h2 svg{width:23px;height:23px;color:var(--blue);flex:none}.content{padding:16px}.field{min-width:0}.field label, .caption-label{display:block;font-weight:700;margin:0 0 5px;font-size:14px}.grid{display:grid;gap:12px;margin-bottom:14px}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.four{grid-template-columns:repeat(4,minmax(0,1fr))}input,select,textarea,button{font:inherit}input,select,textarea{width:100%;min-width:0;border:1px solid #b7c5d6;border-radius:7px;background:white;color:var(--ink);padding:10px 11px}input:focus,select:focus,textarea:focus{outline:2px solid #6ba3ef;outline-offset:1px}textarea{min-height:105px;resize:vertical}small,.hint{font-size:12px;color:var(--muted)}.titleline{display:flex;justify-content:space-between;align-items:center;gap:8px}.counter{font-size:12px;color:var(--muted)}fieldset{margin:12px 0 15px;padding:0;border:0;min-width:0}legend{width:100%;padding:9px 12px;background:#e0efff;color:#123b70;font-weight:750;border-radius:7px;margin-bottom:11px}.info{background:#e9f4ff;color:#244e7a;padding:11px;border-radius:7px;font-size:13px;margin:10px 0}.info a,details a{color:#1257a5}.summary{padding:5px 16px 16px}.summary-row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #e4e9ef;align-items:center}.summary-row span:last-child{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.price{font-weight:800;font-size:17px}.price span:last-child{font-size:27px;color:#087b2d}.profit{background:#e4f6e8;border:0;padding:12px 10px;border-radius:7px;margin-top:8px;color:#176329;font-weight:800}.profit span:last-child{font-size:22px}.actions{display:flex;flex-wrap:wrap;gap:8px}button{border:1px solid transparent;border-radius:8px;padding:12px 15px;font-weight:700;cursor:pointer}button:focus-visible{outline:2px solid #123b70;outline-offset:2px}button.primary{background:#087e35;color:#fff;flex:1.4}button.secondary{background:white;border-color:#1765d9;color:#135ac5;flex:1}button.blue{background:#1765d9;color:white;flex:1}button:disabled{opacity:.5;cursor:not-allowed}output{display:block;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.7}output:empty::before{content:'Preencha o cadastro e calcule o preço para visualizar a prévia.';color:var(--muted)}output.error{color:#a52222}details{font-size:13px;color:var(--muted)}details summary{cursor:pointer;font-weight:650}footer{font-size:12px;color:var(--muted);padding:17px;text-align:center}.saved-item{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:10px 0}.saved-item strong{overflow-wrap:anywhere}.saved-item button{padding:6px 9px;font-size:12px}.saved-actions{display:flex;gap:6px;flex:none}.sr{position:absolute;clip:rect(0,0,0,0)}@media(min-width:1550px){main{padding:24px 28px}}@media(max-width:1150px){.shell{grid-template-columns:180px minmax(0,1fr)}.dashboard{grid-template-columns:minmax(0,1fr) minmax(0,.95fr)}.four{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:900px){.shell{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line);padding:8px 12px}nav{display:flex;overflow:auto}nav a{white-space:nowrap;padding:9px}.status{display:none}.dashboard{grid-template-columns:1fr}.platform{display:none}header{padding:15px}.brand-icon{width:42px;height:42px}}@media(max-width:520px){main{padding:10px}.two,.three{grid-template-columns:1fr}.panel h2{font-size:18px}.content{padding:12px}.actions button{flex:1 1 auto}.price span:last-child{font-size:23px}}
+</style></head><body><header><svg class="brand-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M6 13h9l8 31h30l6-22H22" stroke="#80cbf3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29" cy="53" r="4" fill="#80cbf3"/><circle cx="48" cy="53" r="4" fill="#80cbf3"/><path d="M19 31l14-12 9 6L58 7m-10 0h10v10" stroke="#ffdb45" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h1>Gestor Inteligente de Anúncios</h1><p>Automação de anúncios para uso próprio</p></div><div class="platform">Mercado Livre · destino</div></header><div class="shell"><aside><nav aria-label="Navegação"><a class="active" href="#cadastro">▣ &nbsp; Cadastro de produto</a><a href="#envio">▤ &nbsp; Frete</a><a href="#precificacao">$ &nbsp; Precificação</a><a href="#previa">▧ &nbsp; Prévia do anúncio</a><a href="#meus-produtos">▣ &nbsp; Meus produtos</a></nav><div class="status">● Demonstração online<small>v6.0 · API não conectada</small></div></aside><main><p class="notice">Protótipo independente, sem conexão com a API do Mercado Livre. Nenhum anúncio é publicado por esta página.</p><form id="f"><div class="dashboard"><div class="stack"><section id="cadastro" class="panel"><h2>⊞ Cadastro de produto</h2><div class="content"><div class="grid"><div class="field"><div class="titleline"><label for="nome">Título do produto (até 60 caracteres)</label><span class="counter" id="contador">0 / 60</span></div><input id="nome" maxlength="60" required placeholder="Informe o título do produto"></div></div><div class="grid two"><div class="field"><label for="marca">Marca</label><input id="marca" maxlength="120" required placeholder="Ex.: Tramontina"></div><div class="field"><label for="modelo">Modelo</label><input id="modelo" maxlength="120" required placeholder="Referência do fabricante"></div></div><div class="grid"><div class="field"><label for="categoria">Categoria do produto</label><input id="categoria" required placeholder="Ex.: Ferramentas — código MLB, se disponível"></div><div class="field"><label for="descricao">Descrição do produto</label><textarea id="descricao" required placeholder="Descreva os benefícios, especificações, modo de uso e itens inclusos."></textarea></div></div><fieldset><legend>▣ Dimensões da embalagem</legend><div class="grid four"><div class="field"><label for="comprimento">Comprimento (cm)</label><input id="comprimento" type="number" min="0.01" step="0.01" required placeholder="0"></div><div class="field"><label for="largura">Largura (cm)</label><input id="largura" type="number" min="0.01" step="0.01" required placeholder="0"></div><div class="field"><label for="altura">Altura (cm)</label><input id="altura" type="number" min="0.01" step="0.01" required placeholder="0"></div><div class="field"><label for="peso">Peso bruto (kg)</label><input id="peso" type="number" min="0.001" step="0.001" required placeholder="0,000"></div></div><small>Use as medidas do produto já embalado.</small></fieldset><div class="grid three"><div class="field"><label for="custo">Custo do produto (R$)</label><input id="custo" type="number" min="0.01" step="0.01" required></div><div class="field"><label for="imposto">Imposto (%)</label><input id="imposto" type="number" min="0" max="100" step="0.01" value="0" required></div><div class="field"><label for="margem">Margem de lucro (%)</label><input id="margem" type="number" min="0" max="99.99" step="0.01" value="21" required></div></div><div class="grid two"><div class="field"><label for="tipo">Tipo de anúncio</label><select id="tipo"><option value="0.12">Clássico — 12%</option><option value="0.17">Premium — 17%</option></select></div><div class="field"><label for="estoque">Estoque (unidades)</label><input id="estoque" type="number" min="0" step="1" required></div></div><details><summary>Outros custos de venda</summary><div class="grid two" style="margin-top:12px"><div class="field"><label for="extra">Custos fixos (R$), sem frete</label><input id="extra" type="number" min="0" step="0.01" value="0" required></div><div class="field"><label for="taxa">Custos percentuais (%), sem imposto</label><input id="taxa" type="number" min="0" max="60" step="0.01" value="0" required></div></div></details></div></section><section class="panel" id="previa"><h2>▧ Prévia do anúncio</h2><div class="content"><output id="resultado" aria-live="polite"></output></div></section></div><div class="stack"><section id="envio" class="panel"><h2>▤ Cálculo de frete</h2><div class="content"><div class="grid two"><div class="field"><label for="regra">Tabela de envio</label><select id="regra"><option value="">Selecione</option><option value="normal">Geral — produtos novos</option><option value="livros">Livros</option><option value="pet">Alimentos para animais</option><option value="super">Full Super / supermercado</option><option value="especial">Categoria especial / outras</option></select></div><div class="field"><label for="reputacao">Reputação</label><select id="reputacao"><option value="">Selecione</option><option value="verde">Verde / MercadoLíder / sem reputação</option><option value="amarela">Amarela</option><option value="outra">Laranja / vermelha</option></select></div><div class="field"><label for="logistica">Modalidade</label><select id="logistica"><option value="">Selecione</option><option value="me2">Full / Coleta / Agência</option><option value="outra">Flex / própria / outra</option></select></div><div class="field"><label for="modoFrete">Método do cálculo</label><select id="modoFrete"><option value="auto">Automático estimado</option><option value="manual">Manual — valor confirmado</option></select></div></div><div id="manualFrete" hidden><div class="field"><label for="frete">Custo de envio confirmado (R$)</label><input id="frete" type="number" min="0" step="0.01"></div></div><div class="field"><label for="rapido">Frete grátis rápido opcional abaixo de R$ 79</label><select id="rapido"><option value="nao">Não</option><option value="sim">Sim</option></select></div><div class="info"><b>ⓘ Estimativa de frete</b><br>O valor depende da faixa de preço, peso e dimensões. Categorias especiais exigem confirmação manual.<div id="pesoInfo" aria-live="polite"></div></div><details><summary>Fonte e limites da tabela</summary><p>Estimativa local baseada na reprodução da tabela geral consultada em 02/12/2026 pelo DashPro. <a href="https://www.mercadolivre.com.br/ajuda/40538" target="_blank" rel="noopener">Tabela oficial 40538</a> · <a href="https://www.dashpronow.com.br/mercado-livre/tabela-de-frete-vendedor" target="_blank" rel="noopener">Fonte dos valores</a>. A categoria não é validada automaticamente e não há consulta em tempo real.</p></details></div></section><section class="panel" id="precificacao"><h2>▧ Resultado da precificação</h2><div class="summary" aria-live="polite"><div class="summary-row price"><span>Preço de venda sugerido</span><span id="s-preco">—</span></div><div class="summary-row"><span>Custo do produto</span><span id="s-custo">—</span></div><div class="summary-row"><span>Frete estimado / manual</span><span id="s-frete">—</span></div><div class="summary-row"><span>Comissão Mercado Livre</span><span id="s-comissao">—</span></div><div class="summary-row"><span>Imposto</span><span id="s-imposto">—</span></div><div class="summary-row"><span>Outros custos</span><span id="s-outros">—</span></div><div class="summary-row profit"><span>Lucro líquido estimado</span><span id="s-lucro">—</span></div><div class="summary-row"><span>Margem de lucro real</span><span id="s-margem">—</span></div><p class="hint">Comissões parametrizadas em 12% e 17%. Confirme tarifas e custos reais antes de publicar.</p></div></section><div class="actions"><button type="submit" class="primary">Calcular preço</button><button type="button" class="secondary" id="limpar">Limpar</button><button type="button" class="blue" id="salvar" disabled>Salvar produto</button></div><section class="panel" id="meus-produtos"><h2>▣ Meus produtos</h2><div class="content"><p class="hint">Rascunhos neste navegador, sem sincronização com o Mercado Livre.</p><div id="rascunhos"></div><p class="hint" id="mensagem" role="status"></p></div></section></div></div></form><footer>Gestor Inteligente de Anúncios · Demonstração independente, não afiliada ao Mercado Livre.</footer></main></div><script>
+const el = id => document.getElementById(id);
+const num = id => Number(el(id).value);
+const brl = value => value.toLocaleString('pt-BR', {style:'currency', currency:'BRL'});
+// Limites superiores de peso em kg e custos em centavos, por faixa de preço.
+const limitesPeso=[.3,.5,1,1.5,2,3,4,5,6,7,8,9,10,11,13,15,17,20,25,30,40,50,60,70,80,90,100,125,150,Infinity];
+const tabela=[
+[565,685,815,1295,1495,1695,1905,2165],
+[595,695,825,1385,1615,1815,2045,2325],
+[605,715,845,1445,1685,1905,2135,2445],
+[615,735,865,1475,1715,1945,2175,2545],
+[625,745,875,1505,1765,1985,2225,2555],
+[635,865,915,1645,1915,2165,2435,2705],
+[645,875,975,1785,2075,2335,2635,2925],
+[655,885,1025,1975,2285,2605,2925,3245],
+[665,895,1035,2595,2915,3335,3645,4085],
+[675,905,1045,2755,3165,3675,4085,4525],
+[685,925,1055,2945,3435,3925,4415,4935],
+[695,935,1065,3025,3525,4035,4535,5075],
+[705,945,1085,3825,4505,5195,5875,6585],
+[705,965,1105,4165,4855,5545,6235,6935],
+[715,1005,1145,4255,4975,5685,6385,7095],
+[725,1025,1165,4555,5295,6055,6815,7565],
+[735,1045,1185,4895,5655,6405,7135,7935],
+[745,1065,1205,5515,6435,7355,8275,9195],
+[765,1105,1225,6455,7575,8545,9625,10685],
+[775,1125,1245,6645,7605,8625,9715,10785],
+[785,1145,1265,6835,7965,8975,10005,10795],
+[795,1165,1285,7095,8185,9285,10345,11165],
+[805,1185,1305,7555,8725,9905,11025,11905],
+[815,1205,1325,8095,9375,10595,11805,12745],
+[825,1225,1345,8465,9795,11075,12335,13315],
+[835,1245,1365,9405,10835,12295,13695,14785],
+[845,1265,1385,10745,12485,14045,15645,16885],
+[855,1285,1405,12015,13895,15695,17485,18885],
+[865,1285,1425,12745,14705,16655,18555,20035],
+[875,1285,1445,16705,19335,21845,24345,26285]];
+const faixas=[1,1900,4900,7900,10000,12000,15000,20000];
+const pesoCubado=()=>num('comprimento')*num('largura')*num('altura')/6000;
+const pesoCobrado=()=>Math.max(num('peso'),pesoCubado());
+function custoEnvio(precoCent,peso,rapido=false){
+  const linha=tabela[limitesPeso.findIndex(x=>peso<=x+1e-10)];
+  if(!linha || !Number.isFinite(peso) || peso<=0) throw new Error('Informe peso e dimensões válidos.');
+  let coluna=faixas.findLastIndex(x=>precoCent>=x); coluna=Math.max(0,coluna);
+  if(rapido && coluna<3) return linha[3];
+  return coluna===0?Math.min(linha[0],Math.ceil(precoCent/2)):linha[coluna];
+}
+// Busca o menor preço em centavos que atinge a margem, examinando cada faixa
+// separadamente: os saltos de frete tornam uma busca global incorreta.
+function precoAuto(fixos,base,peso,rapido){
+ const fixosCent=Math.round(fixos*100);
+ const ok=p=>p*base+1e-8>=fixosCent+custoEnvio(p,peso,rapido);
+ // A faixa inferior tem teto de 50% e arredondamento: examinar centavo a centavo.
+ for(let p=1;p<1900;p++) if(ok(p)) return {preco:p/100,frete:custoEnvio(p,peso,rapido)/100};
+ for(let i=1;i<faixas.length;i++){
+  const lo=faixas[i],hi=i===faixas.length-1?Infinity:faixas[i+1]-1;
+  const fee=custoEnvio(lo,peso,rapido);
+  const p=Math.max(lo,Math.ceil((fixosCent+fee)/base-1e-9));
+  if(p<=hi && ok(p)) return {preco:p/100,frete:fee/100};
+ }
+ throw new Error('Não foi possível calcular o preço.');
+}
+function atualizarCampos(){
+ const manual=el('modoFrete').value==='manual';
+ el('manualFrete').hidden=!manual; el('frete').required=manual; el('frete').disabled=!manual;
+ el('pesoInfo').textContent=['comprimento','largura','altura','peso'].every(id=>num(id)>0)?'Peso volumétrico estimado: '+pesoCubado().toLocaleString('pt-BR',{maximumFractionDigits:3})+' kg | Peso considerado: '+pesoCobrado().toLocaleString('pt-BR',{maximumFractionDigits:3})+' kg':'';
+}
+el('f').addEventListener('input',atualizarCampos); atualizarCampos();
+const calc = ({custo,frete,extra,comissao,imposto,taxa,margem,auto,peso,rapido}) => {
+  let fixos = custo + frete + extra;
+  if (!Number.isFinite(margem) || margem < 0 || margem >= 1) throw new Error('Informe uma margem válida entre 0 e 99,99%.');
+  const base = 1 - comissao - imposto - taxa - margem;
+  if (base <= 0.0000001) throw new Error('Os percentuais informados não permitem atingir a margem desejada. Revise a margem, o imposto e os demais custos.');
+  let preco;
+  if(auto){const r=precoAuto(custo+extra,base,peso,rapido); preco=r.preco; frete=r.frete; fixos=custo+extra+frete;}
+  else preco = Math.ceil(fixos / base * 100 - 1e-9) / 100;
+  const lucro = preco - fixos - preco * (comissao + imposto + taxa);
+  if (!Number.isFinite(preco) || !Number.isFinite(lucro)) throw new Error('Revise os valores informados.');
+  return {preco,lucro,frete,comissao:preco*comissao,imposto:preco*imposto,outrosPercentuais:preco*taxa};
+};
+el('f').addEventListener('input', () => {el('resultado').textContent = ''; resetSummary();});
+el('f').addEventListener('submit', e => {
+  e.preventDefault();
+  try {
+    const auto=el('modoFrete').value==='auto';
+    if(!el('regra').value || !el('reputacao').value || !el('logistica').value) throw new Error('Selecione tabela, reputação e modalidade de envio.');
+    if(auto && (el('regra').value!=='normal' || el('reputacao').value!=='verde' || el('logistica').value!=='me2')) throw new Error('Esta combinação exige uma tabela diferente. Selecione modo manual e informe o custo confirmado.');
+    const valores = {auto,peso:pesoCobrado(),rapido:el('rapido').value==='sim',custo:num('custo'),frete:auto?0:num('frete'),extra:num('extra'),comissao:num('tipo'),imposto:num('imposto')/100,taxa:num('taxa')/100,margem:num('margem')/100};
+    const r = calc(valores);
+    showSummary(r,valores);
+    el('resultado').classList.remove('error'); el('resultado').textContent = [
+      'Prévia — não publicada',
+      'Título: ' + el('nome').value,
+      'Marca: ' + el('marca').value.trim(),
+      'Modelo: ' + el('modelo').value.trim(),
+      'Descrição: ' + el('descricao').value,
+      'Categoria: ' + el('categoria').value,
+      'Embalagem (C × L × A): ' + ['comprimento','largura','altura'].map(id=>num(id).toLocaleString('pt-BR')).join(' × ') + ' cm',
+      'Peso bruto: ' + num('peso').toLocaleString('pt-BR') + ' kg',
+      'Estoque: ' + num('estoque'),
+      'Tipo de anúncio: ' + el('tipo').selectedOptions[0].textContent,
+      '',
+      'Custo do produto: ' + brl(valores.custo),
+      'Peso volumétrico estimado: ' + pesoCubado().toLocaleString('pt-BR',{maximumFractionDigits:3}) + ' kg',
+      'Peso considerado estimado: ' + pesoCobrado().toLocaleString('pt-BR',{maximumFractionDigits:3}) + ' kg',
+      'Custo de envio ('+(auto?'tabela geral estimada':'manual')+'): ' + brl(r.frete),
+      'Faixa de preço: ' + (r.preco<19?'Até R$ 18,99':r.preco<49?'R$ 19 a 48,99':r.preco<79?'R$ 49 a 78,99':r.preco<100?'R$ 79 a 99,99':r.preco<120?'R$ 100 a 119,99':r.preco<150?'R$ 120 a 149,99':r.preco<200?'R$ 150 a 199,99':'A partir de R$ 200'),
+      'Comissão estimada: ' + brl(r.comissao),
+      'Imposto estimado: ' + brl(r.imposto),
+      'Outros custos fixos: ' + brl(valores.extra),
+      'Outros custos percentuais: ' + brl(r.outrosPercentuais),
+      'Preço estimado: ' + brl(r.preco),
+      'Lucro estimado: ' + brl(r.lucro),
+      'Margem desejada: ' + (valores.margem*100).toLocaleString('pt-BR',{maximumFractionDigits:2}) + '%',
+      'Margem estimada: ' + (r.lucro/r.preco*100).toLocaleString('pt-BR',{maximumFractionDigits:2}) + '%'
+    ].join('\n');
+  } catch (erro) {
+    resetSummary(); el('resultado').textContent = erro.message; el('resultado').classList.add('error'); el('resultado').scrollIntoView({block:'nearest',behavior:'smooth'});
+  }
+});
+
+let ultimo=null; const ids=['nome','marca','modelo','categoria','descricao','comprimento','largura','altura','peso','custo','imposto','margem','tipo','estoque','extra','taxa','regra','reputacao','logistica','modoFrete','frete','rapido'];
+function resetSummary(){ultimo=null; ['preco','custo','frete','comissao','imposto','outros','lucro','margem'].forEach(k=>el('s-'+k).textContent='—');el('salvar').disabled=true;el('resultado').classList.remove('error');}
+function showSummary(r,v){ultimo={r,v};const data={preco:r.preco,custo:v.custo,frete:r.frete,comissao:r.comissao,imposto:r.imposto,outros:v.extra+r.outrosPercentuais,lucro:r.lucro};Object.entries(data).forEach(([k,val])=>el('s-'+k).textContent=brl(val));el('s-margem').textContent=(r.lucro/r.preco*100).toLocaleString('pt-BR',{maximumFractionDigits:2})+'%';el('salvar').disabled=false;}
+function count(){el('contador').textContent=el('nome').value.length+' / 60';}el('nome').addEventListener('input',count);count();
+el('limpar').addEventListener('click',()=>{el('f').reset();atualizarCampos();count();resetSummary();el('resultado').textContent='';});
+const KEY='gestor-anuncios-rascunhos-v6';let drafts=[];try{drafts=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(drafts))drafts=[];}catch(e){drafts=[];}
+function persist(next){try{localStorage.setItem(KEY,JSON.stringify(next));drafts=next;renderDrafts();return true;}catch(e){el('mensagem').textContent='Não foi possível gravar no navegador.';return false;}}
+function renderDrafts(){const root=el('rascunhos');root.replaceChildren();if(!drafts.length){root.textContent='Nenhum produto salvo.';return;}drafts.forEach(d=>{const row=document.createElement('div');row.className='saved-item';const name=document.createElement('strong');name.textContent=d.fields.nome+' · '+brl(d.preco);const actions=document.createElement('div');actions.className='saved-actions';const open=document.createElement('button');open.type='button';open.className='secondary';open.textContent='Abrir';open.onclick=()=>{ids.forEach(k=>{el(k).value=d.fields[k]??''});atualizarCampos();count();resetSummary();el('resultado').textContent='';el('f').requestSubmit();location.hash='cadastro';};const del=document.createElement('button');del.type='button';del.className='secondary';del.textContent='Excluir';del.onclick=()=>{if(confirm('Excluir este rascunho?'))persist(drafts.filter(x=>x.id!==d.id));};actions.append(open,del);row.append(name,actions);root.append(row);});}
+el('salvar').addEventListener('click',()=>{if(!ultimo)return;const fields=Object.fromEntries(ids.map(k=>[k,el(k).value]));const d={id:String(Date.now())+'-'+Math.random().toString(36).slice(2),fields,preco:ultimo.r.preco};if(persist([...drafts,d]))el('mensagem').textContent='Produto salvo neste navegador.';});renderDrafts();
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('nav a').forEach(x=>x.classList.toggle('active',x===a));}));
+</script></body></html>
